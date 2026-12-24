@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>doodtlo</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; min-height: 100%; margin: 0; }
+    body {
+      min-height: 100svh;
+      overflow: hidden;
+      background: #101010 url("/img/bgy.png") center center / cover no-repeat fixed;
+    }
+    .enter-link {
+      position: fixed;
+    /*left: clamp(28px, 7vw, 110px);
+      /bottom: clamp(34px, 9vh, 90px);
+       /display: block;
+     / width: clamp(104px, 11vw, 144px);
+      line-height: 0;
+      
+      */ left: 32vw;
+      bottom: 1vw;
+      display: block;
+      width: 36vw;
+      max-width: 520px;
+      max-height: 70vh;
+      line-height: 0;
+      z-index: 2;
+      transition: transform 180ms ease, filter 180ms ease;
+    }
+    .enter-link:hover, .enter-link:focus-visible {
+      transform: translateY(-4px) scale(1.04);
+      filter: drop-shadow(0 5px 12px #0009);
+    }
+    .enter-link:focus-visible { outline: 2px solid white; outline-offset: 7px; }
+    .enter-link img { display: block; width: 100%; height: auto; }
+    @media (max-width: 600px) {
+      .enter-link { width: 112px; left: 7vw; bottom: 8vh; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .enter-link { transition: none; }
+    }
+  </style>
+</head>
+<body>
+    <div id="vn-intro">
+  <div class="vn-box">
+    Best viewed on desktop if possible.<br>
+    To enter press the pink hair girl.
+  </div>
+</div>
+
+<style>
+#vn-intro {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 20px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+#vn-intro.show { opacity: 0.8; }
+#vn-intro.fade { opacity: 0; transition: opacity 1s ease; }
+
+.vn-box {
+  width: min(800px, 100%);
+  padding: 20px 28px;
+  background: rgba(120, 60, 85, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+</style>
+
+<script>
+const intro = document.getElementById('vn-intro');
+setTimeout(() => {
+  intro.classList.add('show');
+  setTimeout(() => {
+    intro.classList.remove('show');
+    intro.classList.add('fade');
+    setTimeout(() => intro.remove(), 1000);
+  }, 4000);
+}, 2500);
+</script>
+    
+    
+    
+    
+   
+  <a class="enter-link" href="/html/main.html" aria-label="Enter doodtlo website">
+    <img src="/img/bgx.png" alt="Enter">
+  </a>
+</body>
+</html>

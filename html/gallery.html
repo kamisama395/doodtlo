@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <base href="/">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doodtlo :: Art Gallery</title>
+    <link rel="stylesheet" href="/css/shared.css?v=2">
+</head>
+<body>
+     <div id="bg-a" class="bg-slider"></div>
+     <div id="bg-b" class="bg-slider"></div>
+  
+
+    <div class="container">
+        <header class="content-box">
+            <h1 style="font-size: 2.2em;"><span class="sfont">DOODTLO</span></h1>
+            <p class="subtitle">~ :3 ~</p>
+        </header>
+
+        <nav class="site-nav">
+             <a href="/html/main.html"><img src="/img/home.jpg" alt="Home" class="img-button" style="height: 150px; width: 300px;"></a>
+            <a href="/html/blog.html"><img src="/img/blog.png" alt="Blog" class="img-button" style="height: 150px; width: 300px;"></a>
+             <a href="/html/gallery.html"><img src="/img/gallery.jpg" alt="Gallery" class="img-button" style="height: 150px; width: 300px;"></a>
+           <a href="/html/guestbook.html"><img src="/img/varity.jpg" alt="Guestbook" class="img-button" style="height: 150px; width: 300px;"></a>
+        </nav>
+
+        <marquee behavior="scroll" direction="left">
+            ★ Art Gallery ★ Sketches, illust , and doodles ★ yorokobe bakaman ★
+        </marquee>
+
+        <div class="layout-wrapper single-column">
+            <div class="main-area">
+                <div class="content-box">
+                    <h2>Art Gallery</h2>
+                    <p style="color:#2c5f7a; margin-bottom: 10px;">
+                        A little collection of things I've drawn, pixeled, and scribbled. 
+                        
+                        <!--Replace the placeholder
+                        boxes below with your own <code>&lt;img src="/img/your-art-1.jpg"&gt;</code> files.-->
+                    </p>
+
+                    <div class="gallery-grid" id="albums">
+                        <p id="albums-status">loading albums...</p>
+                    </div>
+
+                    <div class="album-modal" id="album-modal" hidden>
+                        <div class="album-modal-box">
+                            <div class="album-modal-head">
+                                <h3 id="album-modal-title"></h3>
+                                <button id="album-modal-close" type="button">✖</button>
+                            </div>
+                            <div class="album-modal-grid" id="album-modal-grid"></div>
+                        </div>
+                    </div>
+
+                    <a href="/html/main.html" class="action-button button-alt" style="margin-top:20px;"> return papi?</a>
+                </div>
+            </div>
+        </div>
+
+        <footer class="content-box">
+            <p style="color: #b2bec3; margin-top: 15px;">
+                © 2026 Doodtlo no ie
+            </p>
+        </footer>
+    </div>
+
+    <script src="/js/shared.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+DOODTLO BLOG SYSTEM
+
+FILES
+- blog.html: the blog archive/list. Do not add article text here.
+- index.html: homepage; automatically shows the two newest previews.
+- posts/: one HTML file per article.
+- js/shared.js: contains the BLOG_POSTS registry near the bottom.
+- posts/POST-TEMPLATE.html: copy this file when creating a new post.
+
+TO ADD A POST
+1. Copy posts/POST-TEMPLATE.html and rename it, e.g. 2026-11-09-my-post.html.
+2. Edit its <title>, the visible <h2>, date, main image path, side image path, and paragraphs.
+3. Put image files in img/ and use paths like img/my-photo.jpg. The large image is the banner; the small image floats on the right beside the text. Remove the small-image <img> line if you do not need it.
+4. Open js/shared.js and add a new object at the TOP of BLOG_POSTS (newest first):
+   { title: "My post", date: "November 9, 2026", file: "posts/2026-11-09-my-post.html", preview: "One or two sentence summary.", image: "img/my-photo.jpg", sideImage: "img/my-small-photo.jpg" },
+   If you do not want a side image, omit sideImage. If no banner, omit image.
+5. Save and upload the changed files/folder to Neocities.
+
+IMPORTANT
+- Neocities is static hosting. The browser cannot automatically scan the posts folder, so adding one entry to BLOG_POSTS is required.
+- Keep js/shared.js and css/shared.css at the website root.
+- The starter posts retain your old blog1/blog2/blog3 titles and placeholder image paths. Replace those image paths with real files you upload.

@@ -1,0 +1,30 @@
+DOODTLO MUSIC PLAYER — FILES TO UPDATE
+
+Upload/replace ONLY these 6 files on Neocities:
+1. js/shared.js       (replace existing)
+2. css/shared.css      (replace existing)
+3. index.html      (replace existing; removes the old one-song widget)
+4. blog.html       (no changes required for the player, but ensure it still loads js/shared.js)
+5. gallery.html    (no changes required for the player, but ensure it still loads js/shared.js)
+6. guestbook.html  (no changes required for the player, but ensure it still loads js/shared.js)
+
+The player is created by js/shared.js on every page. Keep this line at the bottom of EVERY page, before </body>:
+<script src="js/shared.js"></script>
+
+HOW TO ADD SONGS:
+Open js/shared.js and find MUSIC_TRACKS near the top. Each track is:
+{ title: "Song title", artist: "Artist", id: "YOUTUBE_VIDEO_ID" }
+
+Example YouTube URL:
+https://www.youtube.com/watch?v=HSDdRxAEdcs
+Video ID = HSDdRxAEdcs
+
+Replace the blank id values for Song 2–Song 5 with the 11-character video IDs from your YouTube links. Edit the title and artist too. Tracks with blank/invalid IDs are automatically hidden from the playlist.
+
+IMPORTANT:
+- Songs are streamed from YouTube. No MP3 files or audio/ directory are needed.
+- The existing track HSDdRxAEdcs is retained as track 1.
+- Page links between your .html pages are intercepted and load only the .container content. The YouTube player stays outside that container, so it continues playing during navigation.
+- This requires the pages to be served from the same Neocities site/domain. Opening the files directly with file:// will not support fetch navigation.
+- YouTube playback can still be blocked by browser autoplay rules, ad blockers, embed restrictions, or a video owner's settings. Start playback with a click.
+- Do not remove js/shared.js or the css/shared.css player styles.
